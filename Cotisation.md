@@ -11,6 +11,7 @@ Le module **Cotisation** a comme objectifs :
 L'association sera en mesure de configurer le module comme suit :
 
  * les mécanismes de cotisation :
+    * Liberapay
     * Paypal
     * carte bleu
     * autre
