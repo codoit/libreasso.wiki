@@ -1,5 +1,3 @@
-# Accueil
-
 **Libreasso** est une solution libre de gestion d'association à but non-lucratif.
 
 La solution est composé de différents modules ayant chacun une fonctionnalité précise.
@@ -17,4 +15,4 @@ La solution est composé de différents modules ayant chacun une fonctionnalité
 
 **Libreasso** repose uniquement sur des composants libres.
 
-![Schéma de Libreasso](img/libreasso.png)
+![Schéma de Libreasso](https://raw.githubusercontent.com/wiki/codoit/libreasso/img/libreasso.png)
