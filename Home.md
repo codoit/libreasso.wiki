@@ -6,6 +6,7 @@ La solution est composé de différents modules ayant chacun une fonctionnalité
 
  * [[Adhérent]]
  * [[Cotisation]]
+ * [[Compte Rendu]]
  * [[Messagerie]]
  * [[Communication]]
  * [[Activité]]
