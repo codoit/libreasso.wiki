@@ -9,3 +9,4 @@ L'association sera en mesure de configurer le module comme suit :
 
  * les activités à venir :
     * à l'aide du module [[Communication]], l'association choisit comment communiquer sur l'activité
+    * à l'aide du module [[Resources]], l'association choisit les fonds nécessaires pour le succès d'une activité
