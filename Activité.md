@@ -1,7 +1,9 @@
 Le module **Activité** a comme objectifs :
 
- * fournir la possibilité à l'adhérent de s'inscrire à une activité de l'association
+ * fournir la possibilité à une personne de s'inscrire à une activité de l'association (sous conditions comme le fait d'être un adhérent ou d'avoir un âge minimum, un apport financier, une promesse de don de produit/service, etc.)
  * permettre à l'association d'avoir un historique des activités qui ont eu lieu
+ * de réaliser des dépendances entre activités afin de motiver les participants au succès d'une précédente activité
+ * de catégoriser les activités afin de faciliter la recherche d'activité en fonction de l'envie des futurs participants
 
 L'association sera en mesure de configurer le module comme suit :
 
