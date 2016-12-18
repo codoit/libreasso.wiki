@@ -4,12 +4,14 @@ La solution est composée de différents modules ayant chacun une fonctionnalit�
 
 ## Modules
 
- * [[Adhérent]]
- * [[Cotisation]]
- * [[Compte Rendu]]
- * [[Messagerie]]
- * [[Communication]]
  * [[Activité]]
+ * [[Adhérent]]
+ * [[Communication]]
+ * [[Compte Rendu]]
+ * [[Cotisation]]
+ * [[Financement]]
+ * [[Messagerie]]
+ * [[Ressource]]
  * [[Site]]
 
 ## Le projet
