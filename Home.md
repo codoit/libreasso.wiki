@@ -11,7 +11,6 @@ La solution est composée de différents modules ayant chacun une fonctionnalit�
  * [[Cotisation]]
  * [[Financement]]
  * [[Messagerie]]
- * [[Ressource]]
  * [[Site]]
 
 ## Le projet
