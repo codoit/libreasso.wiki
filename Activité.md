@@ -10,4 +10,4 @@ L'association sera en mesure de configurer le module comme suit :
 
  * les activités à venir :
     * à l'aide du module [[Communication]], l'association choisit comment communiquer sur l'activité
-    * à l'aide du module [[Financement]], l'association choisit des montants nécessaire à la réussite d'une activité et automatise les dons financiers nécessaires au démarrage d'une activité
+    * à l'aide du module [[Financement]], les dons faits pour la réussite d'une activité sont automatiquement effectués dans le compte bancaire de l'association
